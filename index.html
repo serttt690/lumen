@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="An interactive light sculpture and atlas of seven threatened tree species." />
+    <link rel="icon" href="./favicon.ico" />
+    <title>LUMEN — Tree Lab</title>
+    <style>html{background:#000;color:#fff}body{margin:0}.fact{visibility:hidden}.inscription svg{display:block;width:100%;height:auto}</style>
+    <script type="module" crossorigin src="./assets/lumen.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/lumen.css">
+  </head>
+  <body>
+    <main class="journey" aria-label="LUMEN">
+      <section class="stage" aria-label="Interactive light sculpture">
+        <div class="scene" id="scene" role="img" aria-label="Scroll to grow the tree. Drag to rotate it at the end."></div>
+        <h1 class="inscription" aria-label="LUMEN">
+          <svg viewBox="0 0 655 147" aria-hidden="true" focusable="false" fill="currentColor">
+            <path d="M4 23 Q25 18 47 20 L47 21 Q36 24 35 40 L32 106 Q32 114 40 114 H64 Q85 114 95 101 Q93 112 89 117 L22 117 Q17 117 8 121 L8 119 Q20 114 21 104 L24 38 Q25 26 19 24 Z"/>
+            <path d="M115 21 H153 V22 Q144 24 144 37 L142 77 Q141 111 169 116 Q197 120 207 94 Q209 89 210 72 L210 38 Q210 25 198 22 V21 H225 V22 Q213 25 213 39 L213 75 Q213 117 178 122 Q132 127 129 84 L130 38 Q130 23 115 22 Z"/>
+            <path d="M249 21 H283 Q276 24 281 34 L314 102 L344 38 Q350 26 344 22 V21 H373 V22 Q363 26 366 43 L376 104 Q378 114 393 116 V117 H351 V116 Q366 114 364 102 L356 34 L312 123 H311 Q289 79 269 39 L262 100 Q260 114 274 116 V117 H246 V116 Q257 114 259 102 L266 40 Q268 24 249 22 Z"/>
+            <path d="M410 21 H488 L490 39 H489 Q484 24 471 24 H440 L438 66 H459 Q475 66 478 54 H479 L478 82 H477 Q474 69 459 69 H438 L437 103 Q437 114 446 114 H469 Q491 114 498 97 H499 L493 117 H411 V116 Q423 114 424 103 L427 38 Q428 25 410 22 Z"/>
+            <path d="M524 21 H553 Q546 25 554 37 L613 105 L612 42 Q612 26 601 22 V21 H628 V22 Q616 24 615 39 L616 122 H614 L541 35 L540 100 Q540 114 554 116 V117 H523 V116 Q537 114 537 101 L538 39 Q537 26 524 22 Z"/>
+          </svg>
+        </h1>
+        <article class="fact glass">
+          <h2>3.04 <span>trillion trees</span></h2>
+          <p>Nearly half of Earth’s trees grow in the tropics and subtropics.</p>
+          <small>Nature, 2015</small>
+        </article>
+        <article class="fact glass">
+          <h2>73,300 <span>species</span></h2>
+          <p>Researchers estimate that nearly 9,000 of Earth’s tree species were still undiscovered in 2022.</p>
+          <small>PNAS, 2022</small>
+        </article>
+        <article class="fact glass">
+          <h2>16,425 <span>species at risk</span></h2>
+          <p>More than one in three tree species assessed by the IUCN faces extinction.</p>
+          <small>IUCN Red List, 2024</small>
+        </article>
+        <p class="scroll-hint" id="scroll-hint" aria-hidden="true">Scroll to grow the tree</p>
+        <div class="scene-error" id="scene-error" hidden>
+          <p>3D is unavailable on this device. The atlas and species data are still accessible.</p>
+          <a href="#atlas">Explore the atlas</a>
+        </div>
+      </section>
+      <span class="tree-anchor" id="tree" aria-hidden="true"></span>
+    </main>
+    <div id="interface"></div>
+  </body>
+</html>
